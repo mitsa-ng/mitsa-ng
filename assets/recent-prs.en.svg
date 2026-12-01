@@ -4,45 +4,45 @@
 <text x="26" y="44" font-size="18" fill="#58a6ff" class="b">Recent Pull Requests</text>
 <text x="814" y="44" font-size="11" fill="#8b949e" text-anchor="end">updated now</text>
 <line x1="26" y1="58" x2="814" y2="58" stroke="#21262d" stroke-width="1"/>
-<circle cx="33" cy="78" r="4.5" fill="#a371f7"/>
-<text x="45" y="82" font-size="11" fill="#a371f7">Merged</text>
-<text x="94.97" y="82" font-size="12.5" fill="#58a6ff" class="b">nanollm</text>
-<text x="146.5625" y="82" font-size="11.5" fill="#8b949e">#1</text>
-<text x="814" y="82" font-size="11" fill="#8b949e" text-anchor="end">3 h ago</text>
-<text x="26" y="102" font-size="13.5" fill="#c9d1d9">docs: add write-up on correctness checks and decode performance</text>
+<circle cx="33" cy="78" r="4.5" fill="#3fb950"/>
+<text x="45" y="82" font-size="11" fill="#3fb950">Open</text>
+<text x="83.31" y="82" font-size="12.5" fill="#58a6ff" class="b">festivities/Cherry</text>
+<text x="202.2125" y="82" font-size="11.5" fill="#8b949e">#1</text>
+<text x="814" y="82" font-size="11" fill="#8b949e" text-anchor="end">1 h ago</text>
+<text x="26" y="102" font-size="13.5" fill="#c9d1d9">feat(strings): game client string tables and MENU in zh-TW, ja, ko and th</text>
 <line x1="26" x2="814" y1="120" y2="120" stroke="#21262d" stroke-width="1"/>
 <circle cx="33" cy="125" r="4.5" fill="#a371f7"/>
 <text x="45" y="129" font-size="11" fill="#a371f7">Merged</text>
-<text x="94.97" y="129" font-size="12.5" fill="#58a6ff" class="b">website</text>
-<text x="146.5625" y="129" font-size="11.5" fill="#8b949e">#17</text>
-<text x="814" y="129" font-size="11" fill="#8b949e" text-anchor="end">4 h ago</text>
-<text x="26" y="149" font-size="13.5" fill="#c9d1d9">style(admin): apply the DESIGN.md palette and heading font</text>
+<text x="94.97" y="129" font-size="12.5" fill="#58a6ff" class="b">nanollm</text>
+<text x="146.5625" y="129" font-size="11.5" fill="#8b949e">#1</text>
+<text x="814" y="129" font-size="11" fill="#8b949e" text-anchor="end">18 h ago</text>
+<text x="26" y="149" font-size="13.5" fill="#c9d1d9">docs: add write-up on correctness checks and decode performance</text>
 <line x1="26" x2="814" y1="167" y2="167" stroke="#21262d" stroke-width="1"/>
 <circle cx="33" cy="172" r="4.5" fill="#a371f7"/>
 <text x="45" y="176" font-size="11" fill="#a371f7">Merged</text>
 <text x="94.97" y="176" font-size="12.5" fill="#58a6ff" class="b">website</text>
-<text x="146.5625" y="176" font-size="11.5" fill="#8b949e">#16</text>
-<text x="814" y="176" font-size="11" fill="#8b949e" text-anchor="end">4 h ago</text>
-<text x="26" y="196" font-size="13.5" fill="#c9d1d9">style(site): apply the DESIGN.md brand (deep teal, Space Grotesk)</text>
+<text x="146.5625" y="176" font-size="11.5" fill="#8b949e">#17</text>
+<text x="814" y="176" font-size="11" fill="#8b949e" text-anchor="end">19 h ago</text>
+<text x="26" y="196" font-size="13.5" fill="#c9d1d9">style(admin): apply the DESIGN.md palette and heading font</text>
 <line x1="26" x2="814" y1="214" y2="214" stroke="#21262d" stroke-width="1"/>
 <circle cx="33" cy="219" r="4.5" fill="#a371f7"/>
 <text x="45" y="223" font-size="11" fill="#a371f7">Merged</text>
 <text x="94.97" y="223" font-size="12.5" fill="#58a6ff" class="b">website</text>
-<text x="146.5625" y="223" font-size="11.5" fill="#8b949e">#18</text>
-<text x="814" y="223" font-size="11" fill="#8b949e" text-anchor="end">4 h ago</text>
-<text x="26" y="243" font-size="13.5" fill="#c9d1d9">fix(proxy): serve apple-icon.png without a locale redirect</text>
+<text x="146.5625" y="223" font-size="11.5" fill="#8b949e">#16</text>
+<text x="814" y="223" font-size="11" fill="#8b949e" text-anchor="end">19 h ago</text>
+<text x="26" y="243" font-size="13.5" fill="#c9d1d9">style(site): apply the DESIGN.md brand (deep teal, Space Grotesk)</text>
 <line x1="26" x2="814" y1="261" y2="261" stroke="#21262d" stroke-width="1"/>
 <circle cx="33" cy="266" r="4.5" fill="#a371f7"/>
 <text x="45" y="270" font-size="11" fill="#a371f7">Merged</text>
 <text x="94.97" y="270" font-size="12.5" fill="#58a6ff" class="b">website</text>
-<text x="146.5625" y="270" font-size="11.5" fill="#8b949e">#15</text>
-<text x="814" y="270" font-size="11" fill="#8b949e" text-anchor="end">4 h ago</text>
-<text x="26" y="290" font-size="13.5" fill="#c9d1d9">chore(git): stop tracking .env.local</text>
+<text x="146.5625" y="270" font-size="11.5" fill="#8b949e">#18</text>
+<text x="814" y="270" font-size="11" fill="#8b949e" text-anchor="end">19 h ago</text>
+<text x="26" y="290" font-size="13.5" fill="#c9d1d9">fix(proxy): serve apple-icon.png without a locale redirect</text>
 <line x1="26" x2="814" y1="308" y2="308" stroke="#21262d" stroke-width="1"/>
 <circle cx="33" cy="313" r="4.5" fill="#a371f7"/>
 <text x="45" y="317" font-size="11" fill="#a371f7">Merged</text>
 <text x="94.97" y="317" font-size="12.5" fill="#58a6ff" class="b">website</text>
-<text x="146.5625" y="317" font-size="11.5" fill="#8b949e">#11</text>
-<text x="814" y="317" font-size="11" fill="#8b949e" text-anchor="end">4 h ago</text>
-<text x="26" y="337" font-size="13.5" fill="#c9d1d9">refactor(api): proxy owns CORS, allow PATCH preflight, stop leaking 500 errors</text>
+<text x="146.5625" y="317" font-size="11.5" fill="#8b949e">#15</text>
+<text x="814" y="317" font-size="11" fill="#8b949e" text-anchor="end">19 h ago</text>
+<text x="26" y="337" font-size="13.5" fill="#c9d1d9">chore(git): stop tracking .env.local</text>
 </svg>
