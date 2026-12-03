@@ -6,43 +6,43 @@
 <line x1="26" y1="58" x2="814" y2="58" stroke="#21262d" stroke-width="1"/>
 <circle cx="33" cy="78" r="4.5" fill="#3fb950"/>
 <text x="45" y="82" font-size="11" fill="#3fb950">Ouverte</text>
-<text x="98.49000000000001" y="82" font-size="12.5" fill="#58a6ff" class="b">festivities/Raspberry</text>
-<text x="238.46" y="82" font-size="11.5" fill="#8b949e">#1</text>
-<text x="814" y="82" font-size="11" fill="#8b949e" text-anchor="end">il y a 6 h</text>
-<text x="26" y="102" font-size="13.5" fill="#c9d1d9">Server list with edit/remove, launch card, last signed-in server, translated sign-in dialog</text>
+<text x="98.49000000000001" y="82" font-size="12.5" fill="#58a6ff" class="b">apache/ozone</text>
+<text x="190.76000000000002" y="82" font-size="11.5" fill="#8b949e">#12143</text>
+<text x="814" y="82" font-size="11" fill="#8b949e" text-anchor="end">il y a 15 h</text>
+<text x="26" y="102" font-size="13.5" fill="#c9d1d9">HDDS-17902. Support x-amz-if-match-last-modified-time in S3 DeleteObject</text>
 <line x1="26" x2="814" y1="120" y2="120" stroke="#21262d" stroke-width="1"/>
-<circle cx="33" cy="125" r="4.5" fill="#a371f7"/>
-<text x="45" y="129" font-size="11" fill="#a371f7">Fusionnée</text>
-<text x="110.14999999999999" y="129" font-size="12.5" fill="#58a6ff" class="b">festivities/Cherry</text>
-<text x="229.0525" y="129" font-size="11.5" fill="#8b949e">#8</text>
-<text x="814" y="129" font-size="11" fill="#8b949e" text-anchor="end">il y a 11 h</text>
-<text x="26" y="149" font-size="13.5" fill="#c9d1d9">Garden: several fish spots per map; whole Classic meadow lake</text>
+<circle cx="33" cy="125" r="4.5" fill="#3fb950"/>
+<text x="45" y="129" font-size="11" fill="#3fb950">Ouverte</text>
+<text x="98.49000000000001" y="129" font-size="12.5" fill="#58a6ff" class="b">festivities/Raspberry</text>
+<text x="238.46" y="129" font-size="11.5" fill="#8b949e">#1</text>
+<text x="814" y="129" font-size="11" fill="#8b949e" text-anchor="end">il y a 1 j</text>
+<text x="26" y="149" font-size="13.5" fill="#c9d1d9">Server list with edit/remove, launch card, last signed-in server, translated sign-in dialog</text>
 <line x1="26" x2="814" y1="167" y2="167" stroke="#21262d" stroke-width="1"/>
-<circle cx="33" cy="172" r="4.5" fill="#3fb950"/>
-<text x="45" y="176" font-size="11" fill="#3fb950">Ouverte</text>
-<text x="98.49000000000001" y="176" font-size="12.5" fill="#58a6ff" class="b">festivities/Cherry</text>
-<text x="217.3925" y="176" font-size="11.5" fill="#8b949e">#7</text>
-<text x="814" y="176" font-size="11" fill="#8b949e" text-anchor="end">il y a 16 h</text>
-<text x="26" y="196" font-size="13.5" fill="#c9d1d9">Extra gachas over fixed item lists</text>
+<circle cx="33" cy="172" r="4.5" fill="#a371f7"/>
+<text x="45" y="176" font-size="11" fill="#a371f7">Fusionnée</text>
+<text x="110.14999999999999" y="176" font-size="12.5" fill="#58a6ff" class="b">festivities/Cherry</text>
+<text x="229.0525" y="176" font-size="11.5" fill="#8b949e">#8</text>
+<text x="814" y="176" font-size="11" fill="#8b949e" text-anchor="end">il y a 1 j</text>
+<text x="26" y="196" font-size="13.5" fill="#c9d1d9">Garden: several fish spots per map; whole Classic meadow lake</text>
 <line x1="26" x2="814" y1="214" y2="214" stroke="#21262d" stroke-width="1"/>
 <circle cx="33" cy="219" r="4.5" fill="#3fb950"/>
 <text x="45" y="223" font-size="11" fill="#3fb950">Ouverte</text>
 <text x="98.49000000000001" y="223" font-size="12.5" fill="#58a6ff" class="b">festivities/Cherry</text>
-<text x="217.3925" y="223" font-size="11.5" fill="#8b949e">#6</text>
-<text x="814" y="223" font-size="11" fill="#8b949e" text-anchor="end">il y a 16 h</text>
-<text x="26" y="243" font-size="13.5" fill="#c9d1d9">Guest sign-in behind auth.guest, with a guest cleanup</text>
+<text x="217.3925" y="223" font-size="11.5" fill="#8b949e">#7</text>
+<text x="814" y="223" font-size="11" fill="#8b949e" text-anchor="end">il y a 1 j</text>
+<text x="26" y="243" font-size="13.5" fill="#c9d1d9">Extra gachas over fixed item lists</text>
 <line x1="26" x2="814" y1="261" y2="261" stroke="#21262d" stroke-width="1"/>
 <circle cx="33" cy="266" r="4.5" fill="#3fb950"/>
 <text x="45" y="270" font-size="11" fill="#3fb950">Ouverte</text>
 <text x="98.49000000000001" y="270" font-size="12.5" fill="#58a6ff" class="b">festivities/Cherry</text>
-<text x="217.3925" y="270" font-size="11.5" fill="#8b949e">#5</text>
-<text x="814" y="270" font-size="11" fill="#8b949e" text-anchor="end">il y a 16 h</text>
-<text x="26" y="290" font-size="13.5" fill="#c9d1d9">Game text in the player's game language (builds on #1)</text>
+<text x="217.3925" y="270" font-size="11.5" fill="#8b949e">#6</text>
+<text x="814" y="270" font-size="11" fill="#8b949e" text-anchor="end">il y a 1 j</text>
+<text x="26" y="290" font-size="13.5" fill="#c9d1d9">Guest sign-in behind auth.guest, with a guest cleanup</text>
 <line x1="26" x2="814" y1="308" y2="308" stroke="#21262d" stroke-width="1"/>
 <circle cx="33" cy="313" r="4.5" fill="#3fb950"/>
 <text x="45" y="317" font-size="11" fill="#3fb950">Ouverte</text>
 <text x="98.49000000000001" y="317" font-size="12.5" fill="#58a6ff" class="b">festivities/Cherry</text>
-<text x="217.3925" y="317" font-size="11.5" fill="#8b949e">#4</text>
-<text x="814" y="317" font-size="11" fill="#8b949e" text-anchor="end">il y a 16 h</text>
-<text x="26" y="337" font-size="13.5" fill="#c9d1d9">Run on a partial asset bucket: stand-ins, landscape shop filter, 2018 Daily Bonus skin</text>
+<text x="217.3925" y="317" font-size="11.5" fill="#8b949e">#5</text>
+<text x="814" y="317" font-size="11" fill="#8b949e" text-anchor="end">il y a 1 j</text>
+<text x="26" y="337" font-size="13.5" fill="#c9d1d9">Game text in the player's game language (builds on #1)</text>
 </svg>
