@@ -9,20 +9,20 @@
 <text x="704" y="84" font-size="11" fill="#8b949e" text-anchor="end">PRs</text>
 <text x="814" y="84" font-size="11" fill="#8b949e" text-anchor="end">マージ済み</text>
 <line x1="26" y1="100" x2="814" y2="100" stroke="#21262d" stroke-width="1"/>
-<text x="26" y="122" font-size="13" fill="#c9d1d9" class="b">libracoder/kiri</text>
-<text x="594" y="122" font-size="13" fill="#8b949e" text-anchor="end">0</text>
-<text x="704" y="122" font-size="13" fill="#c9d1d9" text-anchor="end">13</text>
-<text x="814" y="122" font-size="13" fill="#8b949e" text-anchor="end">0</text>
+<text x="26" y="122" font-size="13" fill="#c9d1d9" class="b">website</text>
+<text x="594" y="122" font-size="13" fill="#8b949e" text-anchor="end">2</text>
+<text x="704" y="122" font-size="13" fill="#c9d1d9" text-anchor="end">20</text>
+<text x="814" y="122" font-size="13" fill="#a371f7" class="b" text-anchor="end">20</text>
 <line x1="26" y1="128" x2="814" y2="128" stroke="#21262d" stroke-width="1"/>
-<text x="26" y="152" font-size="13" fill="#c9d1d9" class="b">google-research/harness2</text>
-<text x="594" y="152" font-size="13" fill="#8b949e" text-anchor="end">1</text>
-<text x="704" y="152" font-size="13" fill="#c9d1d9" text-anchor="end">10</text>
+<text x="26" y="152" font-size="13" fill="#c9d1d9" class="b">libracoder/kiri</text>
+<text x="594" y="152" font-size="13" fill="#8b949e" text-anchor="end">0</text>
+<text x="704" y="152" font-size="13" fill="#c9d1d9" text-anchor="end">13</text>
 <text x="814" y="152" font-size="13" fill="#8b949e" text-anchor="end">0</text>
 <line x1="26" y1="158" x2="814" y2="158" stroke="#21262d" stroke-width="1"/>
-<text x="26" y="182" font-size="13" fill="#c9d1d9" class="b">website</text>
-<text x="594" y="182" font-size="13" fill="#8b949e" text-anchor="end">2</text>
-<text x="704" y="182" font-size="13" fill="#c9d1d9" text-anchor="end">9</text>
-<text x="814" y="182" font-size="13" fill="#a371f7" class="b" text-anchor="end">9</text>
+<text x="26" y="182" font-size="13" fill="#c9d1d9" class="b">google-research/harness2</text>
+<text x="594" y="182" font-size="13" fill="#8b949e" text-anchor="end">1</text>
+<text x="704" y="182" font-size="13" fill="#c9d1d9" text-anchor="end">10</text>
+<text x="814" y="182" font-size="13" fill="#8b949e" text-anchor="end">0</text>
 <line x1="26" y1="188" x2="814" y2="188" stroke="#21262d" stroke-width="1"/>
 <text x="26" y="212" font-size="13" fill="#c9d1d9" class="b">KytyPS5</text>
 <text x="594" y="212" font-size="13" fill="#8b949e" text-anchor="end">0</text>
@@ -72,7 +72,7 @@
 <line x1="26" y1="468" x2="814" y2="468" stroke="#30363d" stroke-width="1"/>
 <text x="26" y="488" font-size="13.5" fill="#58a6ff" class="b">合計</text>
 <text x="594" y="488" font-size="13.5" fill="#c9d1d9" class="b" text-anchor="end">10</text>
-<text x="704" y="488" font-size="13.5" fill="#c9d1d9" class="b" text-anchor="end">91</text>
-<text x="814" y="488" font-size="13.5" fill="#c9d1d9" class="b" text-anchor="end">27</text>
+<text x="704" y="488" font-size="13.5" fill="#c9d1d9" class="b" text-anchor="end">102</text>
+<text x="814" y="488" font-size="13.5" fill="#c9d1d9" class="b" text-anchor="end">38</text>
 <text x="814" y="508" font-size="11" fill="#8b949e" text-anchor="end">他 12 プロジェクト</text>
 </svg>
