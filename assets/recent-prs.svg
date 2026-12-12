@@ -8,21 +8,21 @@
 <text x="45" y="82" font-size="11" fill="#3fb950">開放中</text>
 <text x="92.0" y="82" font-size="12.5" fill="#58a6ff" class="b">vllm-project/vllm</text>
 <text x="199.905" y="82" font-size="11.5" fill="#8b949e">#69202</text>
-<text x="814" y="82" font-size="11" fill="#8b949e" text-anchor="end">7小時前</text>
+<text x="814" y="82" font-size="11" fill="#8b949e" text-anchor="end">21小時前</text>
 <text x="26" y="102" font-size="13.5" fill="#c9d1d9">[Bugfix][Frontend] Mark background /v1/responses as in_progress while generating</text>
 <line x1="26" x2="814" y1="120" y2="120" stroke="#21262d" stroke-width="1"/>
 <circle cx="33" cy="125" r="4.5" fill="#3fb950"/>
 <text x="45" y="129" font-size="11" fill="#3fb950">開放中</text>
 <text x="92.0" y="129" font-size="12.5" fill="#58a6ff" class="b">vllm-project/vllm</text>
 <text x="199.905" y="129" font-size="11.5" fill="#8b949e">#69402</text>
-<text x="814" y="129" font-size="11" fill="#8b949e" text-anchor="end">8小時前</text>
+<text x="814" y="129" font-size="11" fill="#8b949e" text-anchor="end">22小時前</text>
 <text x="26" y="149" font-size="13.5" fill="#c9d1d9">[Feature][Frontend] Support /v1/responses in vllm run-batch</text>
 <line x1="26" x2="814" y1="167" y2="167" stroke="#21262d" stroke-width="1"/>
 <circle cx="33" cy="172" r="4.5" fill="#3fb950"/>
 <text x="45" y="176" font-size="11" fill="#3fb950">開放中</text>
 <text x="92.0" y="176" font-size="12.5" fill="#58a6ff" class="b">apache/datafusion</text>
 <text x="211.03500000000003" y="176" font-size="11.5" fill="#8b949e">#27666</text>
-<text x="814" y="176" font-size="11" fill="#8b949e" text-anchor="end">1天前</text>
+<text x="814" y="176" font-size="11" fill="#8b949e" text-anchor="end">2天前</text>
 <text x="26" y="196" font-size="13.5" fill="#c9d1d9">fix: keep FilterExec disjunction estimates above a known branch</text>
 <line x1="26" x2="814" y1="214" y2="214" stroke="#21262d" stroke-width="1"/>
 <circle cx="33" cy="219" r="4.5" fill="#3fb950"/>
@@ -36,7 +36,7 @@
 <text x="45" y="270" font-size="11" fill="#3fb950">開放中</text>
 <text x="92.0" y="270" font-size="12.5" fill="#58a6ff" class="b">apache/datafusion</text>
 <text x="211.03500000000003" y="270" font-size="11.5" fill="#8b949e">#27700</text>
-<text x="814" y="270" font-size="11" fill="#8b949e" text-anchor="end">3天前</text>
+<text x="814" y="270" font-size="11" fill="#8b949e" text-anchor="end">4天前</text>
 <text x="26" y="290" font-size="13.5" fill="#c9d1d9">fix: compare nested dictionary null encodings as one value in ScalarV…</text>
 <line x1="26" x2="814" y1="308" y2="308" stroke="#21262d" stroke-width="1"/>
 <circle cx="33" cy="313" r="4.5" fill="#3fb950"/>
