@@ -71,8 +71,8 @@
 <line x1="26" y1="458" x2="814" y2="458" stroke="#d8dee4" stroke-width="1"/>
 <line x1="26" y1="468" x2="814" y2="468" stroke="#d0d7de" stroke-width="1"/>
 <text x="26" y="488" font-size="13.5" fill="#0969da" class="b">Total</text>
-<text x="594" y="488" font-size="13.5" fill="#1f2328" class="b" text-anchor="end">10</text>
-<text x="704" y="488" font-size="13.5" fill="#1f2328" class="b" text-anchor="end">104</text>
-<text x="814" y="488" font-size="13.5" fill="#1f2328" class="b" text-anchor="end">39</text>
+<text x="594" y="488" font-size="13.5" fill="#1f2328" class="b" text-anchor="end">12</text>
+<text x="704" y="488" font-size="13.5" fill="#1f2328" class="b" text-anchor="end">105</text>
+<text x="814" y="488" font-size="13.5" fill="#1f2328" class="b" text-anchor="end">40</text>
 <text x="814" y="508" font-size="11" fill="#656d76" text-anchor="end">+13 autres projets</text>
 </svg>
