@@ -39,9 +39,4 @@ Je crée des sites en freelance et en job étudiant, et je corrige des bugs open
 
 ## Statistiques Issues / PR
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats.fr.svg">
-  <img width="92%" src="./assets/stats.fr.light.svg" alt="Issues, PR et PR fusionnées par projet">
-</picture>
-
 Je cherche un poste support live / infra.
