@@ -1,40 +1,71 @@
-# Nati (mitsa-ng)
+<div align="center">
 
-**繁體中文** · [English](./README.en.md) · [日本語](./README.ja.md) · [Français](./README.fr.md)
+```console
+$ whoami
+nati — student developer, tainan, taiwan
+typescript full-stack by day, rust by night
+```
 
-台灣學生，獨立開發者，主要寫 TS 與 Rust。
+</div>
 
-接案、打工寫網站，也幫開源專案修 bug。
+```console
+$ cat about.txt
+```
 
-## 能做的事
+- 🔧 Building small, correct things — zero-dependency reimplementations, local-first privacy tools
+- 🌊 Open-source infra contributor: [Apache DataFusion](https://github.com/apache/datafusion) · [Apache Ozone](https://github.com/apache/ozone) · [Apache Kafka](https://github.com/apache/kafka) · [Ray](https://github.com/ray-project/ray)
+- 🏥 Healthcare interop nerd: FHIR R4 toolkits, HL7v2 bridges, SMART on FHIR
+- 🎮 Games, VTuber tech, Live2D — if it renders, I'll poke it
+- 📍 Tainan, Taiwan · National University of Tainan
 
-- 直播技術支援：OBS、臉部追蹤、串流排查
-- 工具開發：overlay、聊天室小工具、內部工具
-- 網站與伺服器：全端網頁、Debian與Proxmox維護
-- 資安與備份：ModSecurity、ZFS、3-2-1 備份
+```console
+$ ls ~/stack
+```
 
-## VTuber 專案
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 
-**[blocktuber](https://github.com/mitsa-ng/blocktuber)**：webcam VTuber 軟體
-- MediaPipe 追蹤，全部本機運算
-- 支援 OBS overlay，打包五個平台
-- 附 Minecraft mod，遊戲畫面也能顯示角色
+```console
+$ ls ~/projects --selected
+```
 
-**[mitsa-live2d](https://github.com/mitsa-ng/mitsa-live2d)**：我的角色從設定圖到 Live2D
-- 設定圖 → 18 個部件 → Live2D 模型
-- 8 版 QA，修掉轉頭時帽子漂移
+| project | what it is | stack |
+|---|---|---|
+| [English-Education-System](https://github.com/mitsa-ng/English-Education-System) | Self-hostable English classroom system — classes, homework, AI essay grading, desktop builds | TypeScript |
+| [redpen-essay-grader](https://github.com/mitsa-ng/redpen-essay-grader) | Desktop essay grader bridging ChatGPT / Claude / Gemini in the browser, visual annotation | TypeScript |
+| [nanollm](https://github.com/mitsa-ng/nanollm) | Minimal dependency-free LLM inference runtime, Qwen2/2.5 end to end | C++17 |
+| [fhir-lens](https://github.com/mitsa-ng/fhir-lens) | Zero-dependency FHIR R4 toolkit — validator, search-param builder | TypeScript |
+| [hl7v2-fhir-bridge](https://github.com/mitsa-ng/hl7v2-fhir-bridge) | HL7 v2.x → FHIR R4 converter, standard library only | Python |
+| [crs-check](https://github.com/mitsa-ng/crs-check) | Offline ModSecurity SecRule parser & request evaluator | TypeScript |
+| [chunk-vault](https://github.com/mitsa-ng/chunk-vault) | Content-defined chunking backup vault with dedup, verification, GC | Python |
+| [threejs-cases](https://github.com/mitsa-ng/threejs-cases) | Four procedural Three.js games/scenes, no assets | HTML/JS |
+| [mitsa-live2d](https://github.com/mitsa-ng/mitsa-live2d) | My VTuber avatar: one character sheet → streamable Live2D model | JavaScript |
+| [snow-overlay](https://github.com/mitsa-ng/snow-overlay) | Desktop snow overlay — it snows, piles up, builds snowmen | Tauri 2 |
 
-**[tts-voice-notes](https://github.com/mitsa-ng/tts-voice-notes)**：多角色配音調查
-- 比較 RVC 與 TTS 在 Mac 上的方案
-- Qwen3-TTS 設計音色，不用真人錄音
+```console
+$ cat stats.json
+```
 
-## 最近 PR
+```json
+{
+  "languages": { "HTML": "30%", "JavaScript": "22%", "TypeScript": "19%", "Python": "15%", "Rust": "6%" },
+  "public_repos": 57,
+  "upstream": ["datafusion", "ozone", "kafka", "ray"],
+  "currently": "shipping small fixes upstream, building local-first tools"
+}
+```
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/recent-prs.svg">
-  <img width="92%" src="./assets/recent-prs.light.svg" alt="最近 PR 動態">
-</picture>
+![contributions](https://ghchart.rshah.org/39d353/mitsa-ng)
 
-[查看全部 →](https://github.com/pulls?q=is%3Apr+author%3Amitsa-ng+sort%3Aupdated-desc)
-
-求職：直播技術支援／基礎架構。
+```console
+$ ./contact --help
+usage: open an issue on any repo, or find me on threads @mitsa.ng
+exit code: 0
+```
